@@ -6,10 +6,10 @@
 
 :root.theme-light {
   --background-image: url(../images/cover-image-light.png);
-  --bg-color: #FFF1F7;
-  --accent-color: #FF8DCB;
+  --bg-color: #fff1f7;
+  --accent-color: #ff8dcb;
   --decor-color: #353430;
-  --header-title-color: #FFC2E6;
+  --header-title-color: #ffc2e6;
   --text-color-title-decor: #353430;
   --text-color-title: #353430;
   --text-color: #353430;
@@ -19,22 +19,21 @@
 .theme-light .header-decoration-dark-theme {
   display: none;
 }
-
 
 @media (prefers-color-scheme: light) {
   :root {
-  --background-image: url(../images/cover-image-light.png);
-  --bg-color: #FFF1F7;
-  --accent-color: #FF8DCB;
-  --decor-color: #353430;
-  --header-title-color: #FFC2E6;
-  --text-color-title-decor: #353430;
-  --text-color-title: #353430;
-  --text-color: #353430;
-  --button-hover-color: #35343066;
-}
+    --background-image: url(../images/cover-image-light.png);
+    --bg-color: #fff1f7;
+    --accent-color: #ff8dcb;
+    --decor-color: #353430;
+    --header-title-color: #ffc2e6;
+    --text-color-title-decor: #353430;
+    --text-color-title: #353430;
+    --text-color: #353430;
+    --button-hover-color: #35343066;
+  }
 
-.theme-light .header-decoration-dark-theme {
-  display: none;
-}
+  .theme-light .header-decoration-dark-theme {
+    display: none;
+  }
 }
